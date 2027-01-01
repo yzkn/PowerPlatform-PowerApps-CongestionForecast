@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>ya_maihama_4fa92</Name>
+  <AppVersion>2027-01-01T14:00:00Z</AppVersion>
+  <Status>Ready</Status>
+  <CreatedByClientVersion>3.22044.29.0</CreatedByClientVersion>
+  <MinClientVersion>3.22044.29.0</MinClientVersion>
+  <Tags>{"primaryDeviceWidth":"1366","primaryDeviceHeight":"768","supportsPortrait":"true","supportsLandscape":"true","primaryFormFactor":"Tablet","publisherVersion":"3.22044.29","minimumRequiredApiVersion":"2.2.0","hasComponent":"false","hasUnlockedComponent":"false","isUnifiedRootApp":"false","sienaVersion":"20220506T124022Z-3.22044.29.0"}</Tags>
+  <IsCdsUpgraded>0</IsCdsUpgraded>
+  <GalleryItemId xsi:nil="true"></GalleryItemId>
+  <BackgroundColor>rgba(255, 255, 255, 1)</BackgroundColor>
+  <DisplayName>Maihama</DisplayName>
+  <Description xsi:nil="true"></Description>
+  <CommitMessage xsi:nil="true"></CommitMessage>
+  <Publisher xsi:nil="true"></Publisher>
+  <AuthorizationReferences>[]</AuthorizationReferences>
+  <ConnectionReferences>{}</ConnectionReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified"}},"dataSources":{"CongestionSituations":{"entitySetName":"ya_congestionsituations","logicalName":"ya_congestionsituation"},"時間帯":{"entitySetName":"ya_congestiontimeslots","logicalName":"ya_congestiontimeslot"},"混雑予想":{"entitySetName":"ya_congestionforecasts","logicalName":"ya_congestionforecast"}}}}</DatabaseReferences>
+  <AppComponents>[]</AppComponents>
+  <AppComponentDependencies>[]</AppComponentDependencies>
+  <CanConsumeAppPass>1</CanConsumeAppPass>
+  <CanvasAppType>0</CanvasAppType>
+  <BypassConsent>0</BypassConsent>
+  <AdminControlBypassConsent>0</AdminControlBypassConsent>
+  <EmbeddedApp xsi:nil="true"></EmbeddedApp>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <CdsDependencies>{"cdsdependencies":[{"logicalname":"ya_congestionsituation","componenttype":1},{"logicalname":"ya_congestiontimeslot","componenttype":1},{"logicalname":"ya_congestionforecast","componenttype":1}]}</CdsDependencies>
+  <IsCustomizable>1</IsCustomizable>
+  <BackgroundImageUri>/CanvasApps/ya_maihama_4fa92_BackgroundImageUri</BackgroundImageUri>
+  <DocumentUri>/CanvasApps/ya_maihama_4fa92_DocumentUri.msapp</DocumentUri>
+</CanvasApp>

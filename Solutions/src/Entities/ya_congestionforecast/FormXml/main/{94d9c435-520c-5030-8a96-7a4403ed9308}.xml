@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{94d9c435-520c-5030-8a96-7a4403ed9308}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{59e2ea9e-729d-5c74-81f3-e43682b376bd}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{27c1a7f7-e2a0-51e8-a4b5-6692bf43aeeb}" name="General"><labels><label description="混雑予想" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{63b78a52-19db-5ee2-8a23-430542d9e9b7}"><labels><label description="日付" languagecode="1041" /></labels><control id="ya_date" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="ya_date" /></cell></row>
+<row><cell id="{0cf3bf73-f0d8-5a49-a31c-ff83d1b4cad4}"><labels><label description="時間帯" languagecode="1041" /></labels><control id="ya_timeslot" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_timeslot" /></cell></row>
+<row><cell id="{0fd2f773-e5c2-5c1a-a41c-bf5daae7302d}"><labels><label description="混雑状況" languagecode="1041" /></labels><control id="ya_situation" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_situation" /></cell></row>
+<row><cell id="{d598e15c-3a75-5c02-ac1a-c75cbc099afc}"><labels><label description="名前" languagecode="1041" /></labels><control id="ya_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_name" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>
